@@ -1,0 +1,95 @@
+{
+  "requirements": [
+    {
+      "id": "R1",
+      "priority": "required",
+      "status": "transferable",
+      "jd_quote": "Excel reporting and analysis.",
+      "cv_quotes": [
+        "Prepared weekly Excel sales reports covering 12 product categories."
+      ],
+      "reason": "Reporting demonstrated; depth of analysis needs review."
+    },
+    {
+      "id": "R2",
+      "priority": "required",
+      "status": "direct",
+      "jd_quote": "Clear communication with teammates.",
+      "cv_quotes": [
+        "Presented campaign findings to a four-person team."
+      ],
+      "reason": "Presentation to a team documented."
+    },
+    {
+      "id": "R3",
+      "priority": "required",
+      "status": "gap",
+      "jd_quote": "Experience using SQL to query data.",
+      "cv_quotes": [],
+      "reason": "No SQL evidence."
+    },
+    {
+      "id": "R4",
+      "priority": "preferred",
+      "status": "direct",
+      "jd_quote": "Exposure to retail or marketing.",
+      "cv_quotes": [
+        "Supported retail campaign tracking and product research."
+      ],
+      "reason": "Direct retail experience."
+    },
+    {
+      "id": "R5",
+      "priority": "preferred",
+      "status": "gap",
+      "jd_quote": "Building dashboards in Power BI.",
+      "cv_quotes": [],
+      "reason": "No Power BI evidence."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "document": "tailored-CV.docx",
+      "kind": "applicant_fact",
+      "draft_quote": "Marketing graduate with experience preparing Excel sales reports and presenting campaign findings.",
+      "source_quotes": [
+        "Example University | BBA in Marketing | 2022\u20132026",
+        "Prepared weekly Excel sales reports covering 12 product categories.",
+        "Presented campaign findings to a four-person team."
+      ],
+      "requirement_ids": [
+        "R1",
+        "R2"
+      ],
+      "reason": "Summary synthesizes source evidence."
+    },
+    {
+      "id": "C2",
+      "document": "cover-letter.docx",
+      "kind": "applicant_fact",
+      "draft_quote": "I prepared weekly Excel sales reports covering 12 product categories and presented campaign findings to a four-person team.",
+      "source_quotes": [
+        "Prepared weekly Excel sales reports covering 12 product categories.",
+        "Presented campaign findings to a four-person team."
+      ],
+      "requirement_ids": [
+        "R1",
+        "R2"
+      ],
+      "reason": "Metrics and actions match source."
+    },
+    {
+      "id": "C3",
+      "document": "cover-letter.docx",
+      "kind": "proposed_motivation",
+      "draft_quote": "I am interested in developing my commercial analysis skills through weekly trading reports and cross-team collaboration.",
+      "source_quotes": [],
+      "requirement_ids": [
+        "R1",
+        "R2"
+      ],
+      "reason": "Draft motivation needs applicant approval."
+    }
+  ]
+}
